@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "race": "Monaco Grand Prix",
+    "location": "Circuit de Monaco",
+    "date": "2026-05-24",
+    "price": 350.00,
+    "stock": 1,
+    "category": "Grandstand"
+  },
+  {
+    "id": 2,
+    "race": "Italian Grand Prix",
+    "location": "Autodromo di Monza",
+    "date": "2026-09-06",
+    "price": 280.00,
+    "stock": 200,
+    "category": "General Admission"
+  },
+  {
+    "id": 3,
+    "race": "British Grand Prix",
+    "location": "Silverstone Circuit",
+    "date": "2026-07-05",
+    "price": 320.00,
+    "stock": 150,
+    "category": "Premium"
+  },
+  {
+    "id": 4,
+    "race": "Bahrain Grand Prix",
+    "location": "Bahrain International Circuit",
+    "date": "2026-03-08",
+    "price": 220.00,
+    "stock": 250,
+    "category": "General Admission"
+  },
+  {
+    "id": 5,
+    "race": "Saudi Arabian Grand Prix",
+    "location": "Jeddah Corniche Circuit",
+    "date": "2026-03-15",
+    "price": 240.00,
+    "stock": 180,
+    "category": "Grandstand"
+  },
+  {
+    "id": 6,
+    "race": "Australian Grand Prix",
+    "location": "Albert Park Circuit, Melbourne",
+    "date": "2026-03-29",
+    "price": 260.00,
+    "stock": 210,
+    "category": "Grandstand"
+  },
+  {
+    "id": 7,
+    "race": "Japanese Grand Prix",
+    "location": "Suzuka International Racing Course",
+    "date": "2026-04-12",
+    "price": 300.00,
+    "stock": 160,
+    "category": "Premium"
+  },
+  {
+    "id": 8,
+    "race": "Spanish Grand Prix",
+    "location": "Circuit de Barcelona-Catalunya",
+    "date": "2026-06-14",
+    "price": 250.00,
+    "stock": 10,
+    "category": "General Admission"
+  },
+  {
+    "id": 9,
+    "race": "Austrian Grand Prix",
+    "location": "Red Bull Ring, Spielberg",
+    "date": "2026-06-28",
+    "price": 270.00,
+    "stock": 0,
+    "category": "Grandstand"
+  },
+  {
+    "id": 10,
+    "race": "Belgian Grand Prix",
+    "location": "Circuit de Spa-Francorchamps",
+    "date": "2026-07-26",
+    "price": 310.00,
+    "stock": 130,
+    "category": "Premium"
+  },
+  {
+    "id": 11,
+    "race": "Dutch Grand Prix",
+    "location": "Circuit Zandvoort",
+    "date": "2026-08-30",
+    "price": 340.00,
+    "stock": 100,
+    "category": "VIP"
+  },
+  {
+    "id": 12,
+    "race": "Abu Dhabi Grand Prix",
+    "location": "Yas Marina Circuit",
+    "date": "2026-12-06",
+    "price": 400.00,
+    "stock": 80,
+    "category": "VIP"
+  }
+]

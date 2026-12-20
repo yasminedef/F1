@@ -1,0 +1,28 @@
+[
+  { "id": 1,  "car_id": 1, "name": "Charles Leclerc",  "number": 16, "wins": 8,   "podiums": 34,  "image_url": "images/drivers/leclerc.png" },
+  { "id": 2,  "car_id": 1, "name": "Lewis Hamilton",   "number": 44, "wins": 105, "podiums": 200, "image_url": "images/drivers/hamilton.png" },
+
+  { "id": 3,  "car_id": 2, "name": "Max Verstappen",   "number": 1,  "wins": 60,  "podiums": 110, "image_url": "images/drivers/verstappen.png" },
+  { "id": 4,  "car_id": 2, "name": "Sergio Perez",     "number": 11, "wins": 6,   "podiums": 40,  "image_url": "images/drivers/perez.png" },
+
+  { "id": 5,  "car_id": 3, "name": "George Russell",   "number": 63, "wins": 3,   "podiums": 15,  "image_url": "images/drivers/goerge.png" },
+  { "id": 6,  "car_id": 3, "name": "Kimi Antonelli",   "number": 12, "wins": 0,   "podiums": 0,   "image_url": "images/drivers/Kimi.png" },
+
+  { "id": 7,  "car_id": 4, "name": "Lando Norris",     "number": 4,  "wins": 4,   "podiums": 25,  "image_url": "images/drivers/lando.png" },
+  { "id": 8,  "car_id": 4, "name": "Oscar Piastri",    "number": 81, "wins": 2,   "podiums": 8,   "image_url": "images/drivers/oscar.png" },
+
+  { "id": 9,  "car_id": 5, "name": "Alexander Albon",  "number": 23, "wins": 0,   "podiums": 2,   "image_url": "images/drivers/albon.png" },
+  { "id": 10, "car_id": 5, "name": "Pierre Gasly",     "number": 10, "wins": 1,   "podiums": 5,   "image_url": "images/drivers/pierre.png" },
+
+  { "id": 11, "car_id": 6, "name": "Fernando Alonso",  "number": 14, "wins": 32,  "podiums": 106, "image_url": "images/drivers/alonso.png" },
+  { "id": 12, "car_id": 6, "name": "Lance Stroll",     "number": 18, "wins": 0,   "podiums": 3,   "image_url": "images/drivers/stroll.png" },
+
+  { "id": 13, "car_id": 7, "name": "Nico Hulkenberg",  "number": 27, "wins": 0,   "podiums": 0,   "image_url": "images/drivers/nico.png" },
+  { "id": 14, "car_id": 7, "name": "Valtteri Bottas",  "number": 77, "wins": 10,  "podiums": 67,  "image_url": "images/drivers/bottas.png" },
+
+  { "id": 15, "car_id": 8, "name": "Isack Hadjar",     "number": 6,  "wins": 0,   "podiums": 0,   "image_url": "images/drivers/hadjer.png" },
+  { "id": 16, "car_id": 8, "name": "Esteban Ocon",     "number": 31, "wins": 1,   "podiums": 3,   "image_url": "images/drivers/ocon.png" },
+
+  { "id": 17, "car_id": 9, "name": "Carlos Sainz",     "number": 55, "wins": 3,   "podiums": 25,  "image_url": "images/drivers/sainz.png" },
+  { "id": 18, "car_id": 9, "name": "Alex Albon",       "number": 23, "wins": 0,   "podiums": 2,   "image_url": "images/drivers/albon.png" }
+]

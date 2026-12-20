@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Ferrari SF-26",
+    "team": "Scuderia Ferrari",
+    "year": 2026,
+    "speed": "380 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/ferrari.png",
+    "description": "La nouvelle génération de la Scuderia Ferrari."
+  },
+  {
+    "id": 2,
+    "name": "Red Bull RB22",
+    "team": "Oracle Red Bull Racing",
+    "year": 2026,
+    "speed": "375 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/redbull.png",
+    "description": "L'écurie autrichienne toujours au sommet."
+  },
+  {
+    "id": 3,
+    "name": "Mercedes W16",
+    "team": "Mercedes-AMG Petronas",
+    "year": 2026,
+    "speed": "378 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/mercedes.png",
+    "description": "La flèche d'argent nouvelle génération."
+  },
+  {
+    "id": 4,
+    "name": "McLaren MCL40",
+    "team": "McLaren Racing",
+    "year": 2026,
+    "speed": "372 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/mclaren.png",
+    "description": "La papaye est de retour au sommet."
+  },
+  {
+    "id": 5,
+    "name": "Alpine A526",
+    "team": "BWT Alpine F1 Team",
+    "year": 2026,
+    "speed": "370 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/al.png",
+    "description": "L'écurie française en pleine reconstruction."
+  },
+  {
+    "id": 6,
+    "name": "Aston Martin AMR26",
+    "team": "Aston Martin Aramco",
+    "year": 2026,
+    "speed": "371 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/aston.png",
+    "description": "L'écurie britannique vise le podium."
+  },
+  {
+    "id": 7,
+    "name": "Audi F1 R26",
+    "team": "Audi F1 Team",
+    "year": 2026,
+    "speed": "369 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/au.png",
+    "description": "La nouvelle écurie Audi entre en F1."
+  },
+  {
+    "id": 8,
+    "name": "Cadillac F1",
+    "team": "Cadillac Formula 1 Team",
+    "year": 2026,
+    "speed": "368 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/cadillac.png",
+    "description": "La 11ème équipe de la grille 2026."
+  },
+  {
+    "id": 9,
+    "name": "Williams FW48",
+    "team": "Williams Racing",
+    "year": 2026,
+    "speed": "370 km/h",
+    "engine": "1.6L V6 Hybrid",
+    "hp": "1000+ HP",
+    "image_url": "images/cars/williams.png",
+    "description": "La renaissance de l'écurie de Grove."
+  }
+]
